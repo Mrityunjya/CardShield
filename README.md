@@ -122,14 +122,6 @@ streamlit run app.py
 
 The application will open in your browser.
 
-## Dataset
-
-This project uses credit card transaction data containing legitimate and fraudulent transactions.
-
-Place the dataset in the appropriate data directory before running the training pipeline.
-
-Ensure that sensitive or restricted datasets are not committed to the repository.
-
 ## Future Enhancements
 
 - Real-time transaction fraud detection.
