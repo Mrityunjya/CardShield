@@ -1,0 +1,24 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/*.csv
+data/*.parquet
+
+# Model artifacts
+models/*.joblib
+models/*.pkl
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
